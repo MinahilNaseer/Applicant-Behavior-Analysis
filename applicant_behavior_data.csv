@@ -1,0 +1,871 @@
+User_ID,Session_ID,Page_Name,Action_Type,Duration_Seconds,Timestamp,Application_Status
+U001,S9536,Confirmation_Page,Click,68,2025-06-01 09:59:00,In Progress
+U001,S9536,Internship_Listings,Scroll,46,2025-06-01 09:59:43,In Progress
+U001,S9536,Confirmation_Page,Visit,14,2025-06-01 10:00:15,In Progress
+U001,S9536,Application_Form,Scroll,115,2025-06-01 10:01:26,In Progress
+U001,S9536,Home,Submit,79,2025-06-01 10:02:54,In Progress
+U002,S9787,Internship_Detail,Submit,40,2025-06-01 13:19:00,Dropped
+U002,S9787,Application_Form,Submit,69,2025-06-01 13:20:05,Dropped
+U002,S9787,Internship_Listings,Submit,119,2025-06-01 13:20:56,Dropped
+U002,S9787,Internship_Detail,Submit,79,2025-06-01 13:21:16,Dropped
+U002,S9787,Internship_Listings,Scroll,76,2025-06-01 13:21:29,Dropped
+U003,S8931,Home,Submit,97,2025-06-01 13:51:00,Completed
+U003,S8931,Application_Form,Visit,56,2025-06-01 13:51:28,Completed
+U003,S8931,Internship_Detail,Submit,81,2025-06-01 13:51:39,Completed
+U004,S5356,Internship_Listings,Submit,22,2025-06-01 13:20:00,Dropped
+U004,S5356,Internship_Listings,Visit,102,2025-06-01 13:21:16,Dropped
+U004,S5356,Application_Form,Scroll,49,2025-06-01 13:21:27,Dropped
+U004,S5356,Internship_Detail,Submit,33,2025-06-01 13:22:30,Dropped
+U005,S9069,Confirmation_Page,Scroll,108,2025-06-01 13:21:00,In Progress
+U005,S9069,Internship_Listings,Exit,45,2025-06-01 13:22:10,In Progress
+U005,S9069,Application_Form,Submit,59,2025-06-01 13:22:33,In Progress
+U005,S9069,Application_Form,Submit,60,2025-06-01 13:23:10,In Progress
+U006,S2405,Home,Click,80,2025-06-01 11:11:00,In Progress
+U006,S2405,Internship_Listings,Exit,87,2025-06-01 11:12:07,In Progress
+U006,S2405,Confirmation_Page,Exit,44,2025-06-01 11:12:35,In Progress
+U006,S2405,Internship_Detail,Visit,104,2025-06-01 11:13:58,In Progress
+U006,S2405,Application_Form,Visit,70,2025-06-01 11:15:19,In Progress
+U006,S2405,Application_Form,Visit,101,2025-06-01 11:16:12,In Progress
+U007,S6821,Home,Scroll,90,2025-06-01 09:55:00,Completed
+U007,S6821,Internship_Listings,Click,21,2025-06-01 09:56:16,Completed
+U007,S6821,Internship_Listings,Scroll,24,2025-06-01 09:57:28,Completed
+U007,S6821,Application_Form,Submit,82,2025-06-01 09:58:15,Completed
+U007,S6821,Home,Scroll,87,2025-06-01 09:58:47,Completed
+U008,S4985,Internship_Listings,Submit,56,2025-06-01 13:03:00,In Progress
+U008,S4985,Application_Form,Visit,11,2025-06-01 13:03:16,In Progress
+U008,S4985,Application_Form,Visit,25,2025-06-01 13:03:59,In Progress
+U008,S4985,Application_Form,Exit,52,2025-06-01 13:05:01,In Progress
+U008,S4985,Application_Form,Submit,78,2025-06-01 13:05:38,In Progress
+U008,S4985,Home,Exit,109,2025-06-01 13:07:02,In Progress
+U009,S9519,Home,Submit,78,2025-06-01 12:13:00,Completed
+U009,S9519,Application_Form,Scroll,119,2025-06-01 12:14:17,Completed
+U009,S9519,Application_Form,Submit,13,2025-06-01 12:14:42,Completed
+U009,S9519,Confirmation_Page,Exit,29,2025-06-01 12:15:46,Completed
+U009,S9519,Internship_Listings,Exit,26,2025-06-01 12:17:01,Completed
+U010,S1331,Confirmation_Page,Exit,37,2025-06-01 09:06:00,In Progress
+U010,S1331,Application_Form,Visit,119,2025-06-01 09:06:25,In Progress
+U010,S1331,Home,Click,58,2025-06-01 09:07:36,In Progress
+U010,S1331,Home,Click,10,2025-06-01 09:08:24,In Progress
+U011,S7803,Home,Submit,39,2025-06-01 13:56:00,Dropped
+U011,S7803,Internship_Listings,Scroll,76,2025-06-01 13:57:04,Dropped
+U011,S7803,Confirmation_Page,Submit,11,2025-06-01 13:58:21,Dropped
+U011,S7803,Internship_Listings,Visit,43,2025-06-01 13:59:26,Dropped
+U011,S7803,Confirmation_Page,Exit,71,2025-06-01 14:00:16,Dropped
+U012,S1700,Application_Form,Scroll,111,2025-06-01 11:30:00,Dropped
+U012,S1700,Confirmation_Page,Click,54,2025-06-01 11:30:58,Dropped
+U012,S1700,Home,Exit,79,2025-06-01 11:32:14,Dropped
+U013,S5601,Internship_Detail,Scroll,83,2025-06-01 12:42:00,Dropped
+U013,S5601,Application_Form,Scroll,9,2025-06-01 12:42:22,Dropped
+U013,S5601,Internship_Detail,Click,85,2025-06-01 12:43:42,Dropped
+U013,S5601,Confirmation_Page,Click,82,2025-06-01 12:44:33,Dropped
+U014,S8515,Home,Submit,41,2025-06-01 13:10:00,Completed
+U014,S8515,Internship_Detail,Visit,92,2025-06-01 13:10:20,Completed
+U014,S8515,Application_Form,Exit,37,2025-06-01 13:10:49,Completed
+U014,S8515,Internship_Listings,Visit,53,2025-06-01 13:10:59,Completed
+U015,S7274,Home,Visit,19,2025-06-01 10:19:00,Completed
+U015,S7274,Home,Exit,20,2025-06-01 10:19:10,Completed
+U015,S7274,Confirmation_Page,Visit,61,2025-06-01 10:19:38,Completed
+U016,S9369,Confirmation_Page,Exit,39,2025-06-01 13:20:00,In Progress
+U016,S9369,Internship_Listings,Submit,30,2025-06-01 13:21:16,In Progress
+U016,S9369,Application_Form,Visit,110,2025-06-01 13:21:34,In Progress
+U016,S9369,Home,Submit,14,2025-06-01 13:22:44,In Progress
+U016,S9369,Application_Form,Scroll,81,2025-06-01 13:24:14,In Progress
+U017,S9636,Confirmation_Page,Visit,26,2025-06-01 12:22:00,Completed
+U017,S9636,Home,Visit,42,2025-06-01 12:23:09,Completed
+U017,S9636,Internship_Listings,Visit,19,2025-06-01 12:24:16,Completed
+U017,S9636,Confirmation_Page,Submit,48,2025-06-01 12:25:46,Completed
+U017,S9636,Internship_Listings,Scroll,62,2025-06-01 12:26:52,Completed
+U017,S9636,Home,Submit,116,2025-06-01 12:28:12,Completed
+U018,S3397,Internship_Detail,Visit,48,2025-06-01 09:09:00,Completed
+U018,S3397,Home,Visit,79,2025-06-01 09:09:28,Completed
+U018,S3397,Application_Form,Submit,119,2025-06-01 09:10:38,Completed
+U018,S3397,Home,Click,32,2025-06-01 09:11:33,Completed
+U018,S3397,Internship_Listings,Exit,109,2025-06-01 09:12:28,Completed
+U018,S3397,Application_Form,Scroll,10,2025-06-01 09:13:04,Completed
+U019,S7630,Application_Form,Exit,39,2025-06-01 11:51:00,In Progress
+U019,S7630,Internship_Listings,Submit,6,2025-06-01 11:52:28,In Progress
+U019,S7630,Confirmation_Page,Visit,71,2025-06-01 11:53:02,In Progress
+U020,S1523,Home,Exit,67,2025-06-01 10:10:00,In Progress
+U020,S1523,Confirmation_Page,Submit,56,2025-06-01 10:10:49,In Progress
+U020,S1523,Internship_Listings,Scroll,36,2025-06-01 10:11:44,In Progress
+U020,S1523,Confirmation_Page,Exit,98,2025-06-01 10:12:41,In Progress
+U020,S1523,Internship_Listings,Visit,80,2025-06-01 10:14:09,In Progress
+U020,S1523,Home,Click,77,2025-06-01 10:15:25,In Progress
+U021,S6840,Home,Submit,68,2025-06-01 13:03:00,Completed
+U021,S6840,Internship_Detail,Submit,46,2025-06-01 13:03:14,Completed
+U021,S6840,Internship_Detail,Exit,19,2025-06-01 13:03:28,Completed
+U021,S6840,Confirmation_Page,Visit,88,2025-06-01 13:04:18,Completed
+U022,S1660,Application_Form,Visit,45,2025-06-01 09:59:00,Completed
+U022,S1660,Internship_Listings,Exit,52,2025-06-01 10:00:20,Completed
+U022,S1660,Internship_Detail,Submit,5,2025-06-01 10:01:09,Completed
+U023,S4439,Confirmation_Page,Submit,97,2025-06-01 13:00:00,In Progress
+U023,S4439,Application_Form,Submit,58,2025-06-01 13:01:01,In Progress
+U023,S4439,Internship_Detail,Visit,91,2025-06-01 13:02:04,In Progress
+U023,S4439,Internship_Detail,Visit,106,2025-06-01 13:03:09,In Progress
+U024,S1374,Confirmation_Page,Click,98,2025-06-01 13:51:00,Dropped
+U024,S1374,Application_Form,Scroll,11,2025-06-01 13:51:41,Dropped
+U024,S1374,Internship_Detail,Submit,94,2025-06-01 13:51:58,Dropped
+U025,S5374,Internship_Listings,Submit,5,2025-06-01 12:30:00,Completed
+U025,S5374,Internship_Listings,Visit,67,2025-06-01 12:30:33,Completed
+U025,S5374,Application_Form,Exit,110,2025-06-01 12:31:37,Completed
+U025,S5374,Home,Click,56,2025-06-01 12:32:49,Completed
+U025,S5374,Confirmation_Page,Submit,70,2025-06-01 12:33:45,Completed
+U025,S5374,Internship_Detail,Submit,26,2025-06-01 12:35:04,Completed
+U026,S9709,Application_Form,Scroll,119,2025-06-01 13:32:00,In Progress
+U026,S9709,Internship_Listings,Scroll,102,2025-06-01 13:33:21,In Progress
+U026,S9709,Application_Form,Submit,108,2025-06-01 13:33:32,In Progress
+U026,S9709,Internship_Listings,Exit,43,2025-06-01 13:34:22,In Progress
+U026,S9709,Internship_Detail,Scroll,102,2025-06-01 13:35:46,In Progress
+U027,S2415,Internship_Detail,Scroll,75,2025-06-01 09:36:00,Completed
+U027,S2415,Internship_Listings,Exit,23,2025-06-01 09:36:52,Completed
+U027,S2415,Internship_Listings,Visit,99,2025-06-01 09:37:52,Completed
+U027,S2415,Internship_Detail,Visit,70,2025-06-01 09:38:24,Completed
+U028,S9879,Internship_Detail,Visit,40,2025-06-01 09:21:00,Dropped
+U028,S9879,Home,Visit,39,2025-06-01 09:22:27,Dropped
+U028,S9879,Home,Exit,28,2025-06-01 09:23:41,Dropped
+U028,S9879,Internship_Listings,Submit,87,2025-06-01 09:23:51,Dropped
+U028,S9879,Internship_Detail,Submit,98,2025-06-01 09:24:56,Dropped
+U029,S9705,Application_Form,Visit,35,2025-06-01 13:08:00,In Progress
+U029,S9705,Confirmation_Page,Visit,11,2025-06-01 13:08:21,In Progress
+U029,S9705,Internship_Detail,Exit,90,2025-06-01 13:09:00,In Progress
+U030,S4693,Confirmation_Page,Submit,85,2025-06-01 12:26:00,In Progress
+U030,S4693,Application_Form,Visit,20,2025-06-01 12:27:21,In Progress
+U030,S4693,Confirmation_Page,Visit,19,2025-06-01 12:28:10,In Progress
+U031,S1983,Internship_Listings,Visit,6,2025-06-01 12:33:00,Completed
+U031,S1983,Home,Scroll,120,2025-06-01 12:33:12,Completed
+U031,S1983,Application_Form,Submit,107,2025-06-01 12:34:12,Completed
+U031,S1983,Application_Form,Exit,32,2025-06-01 12:34:54,Completed
+U031,S1983,Internship_Detail,Visit,71,2025-06-01 12:35:47,Completed
+U032,S8937,Internship_Listings,Visit,22,2025-06-01 10:27:00,Dropped
+U032,S8937,Internship_Detail,Scroll,101,2025-06-01 10:27:23,Dropped
+U032,S8937,Confirmation_Page,Submit,16,2025-06-01 10:28:15,Dropped
+U032,S8937,Internship_Listings,Visit,109,2025-06-01 10:29:00,Dropped
+U032,S8937,Internship_Detail,Scroll,47,2025-06-01 10:30:08,Dropped
+U032,S8937,Application_Form,Scroll,80,2025-06-01 10:31:14,Dropped
+U033,S7635,Application_Form,Submit,54,2025-06-01 11:05:00,Dropped
+U033,S7635,Confirmation_Page,Visit,100,2025-06-01 11:05:23,Dropped
+U033,S7635,Internship_Listings,Click,85,2025-06-01 11:06:31,Dropped
+U034,S8359,Internship_Listings,Exit,106,2025-06-01 10:12:00,Dropped
+U034,S8359,Internship_Listings,Submit,27,2025-06-01 10:12:32,Dropped
+U034,S8359,Home,Visit,116,2025-06-01 10:13:08,Dropped
+U034,S8359,Application_Form,Scroll,108,2025-06-01 10:13:55,Dropped
+U034,S8359,Application_Form,Visit,27,2025-06-01 10:14:06,Dropped
+U034,S8359,Confirmation_Page,Visit,95,2025-06-01 10:14:56,Dropped
+U035,S3542,Confirmation_Page,Visit,77,2025-06-01 11:20:00,Dropped
+U035,S3542,Internship_Detail,Submit,35,2025-06-01 11:21:07,Dropped
+U035,S3542,Application_Form,Click,52,2025-06-01 11:22:06,Dropped
+U036,S4305,Home,Click,97,2025-06-01 12:18:00,Completed
+U036,S4305,Home,Visit,12,2025-06-01 12:18:47,Completed
+U036,S4305,Internship_Listings,Submit,40,2025-06-01 12:19:40,Completed
+U037,S9635,Application_Form,Submit,85,2025-06-01 12:16:00,Dropped
+U037,S9635,Application_Form,Click,79,2025-06-01 12:16:54,Dropped
+U037,S9635,Application_Form,Click,20,2025-06-01 12:18:17,Dropped
+U037,S9635,Internship_Listings,Scroll,78,2025-06-01 12:19:16,Dropped
+U038,S9670,Internship_Listings,Visit,112,2025-06-01 13:28:00,In Progress
+U038,S9670,Home,Scroll,6,2025-06-01 13:28:41,In Progress
+U038,S9670,Internship_Detail,Scroll,44,2025-06-01 13:30:07,In Progress
+U039,S1137,Home,Visit,12,2025-06-01 13:08:00,Completed
+U039,S1137,Application_Form,Scroll,117,2025-06-01 13:09:17,Completed
+U039,S1137,Internship_Detail,Visit,25,2025-06-01 13:10:30,Completed
+U039,S1137,Internship_Detail,Exit,33,2025-06-01 13:11:33,Completed
+U039,S1137,Internship_Detail,Click,119,2025-06-01 13:12:19,Completed
+U040,S1308,Internship_Listings,Visit,54,2025-06-01 12:43:00,In Progress
+U040,S1308,Application_Form,Click,50,2025-06-01 12:43:23,In Progress
+U040,S1308,Application_Form,Click,87,2025-06-01 12:44:49,In Progress
+U040,S1308,Internship_Detail,Visit,89,2025-06-01 12:45:28,In Progress
+U040,S1308,Home,Visit,21,2025-06-01 12:46:19,In Progress
+U040,S1308,Internship_Listings,Click,48,2025-06-01 12:47:15,In Progress
+U041,S2526,Application_Form,Submit,110,2025-06-01 12:14:00,Completed
+U041,S2526,Internship_Detail,Visit,111,2025-06-01 12:14:47,Completed
+U041,S2526,Internship_Detail,Click,57,2025-06-01 12:16:08,Completed
+U042,S3160,Application_Form,Exit,16,2025-06-01 11:06:00,In Progress
+U042,S3160,Internship_Listings,Click,94,2025-06-01 11:06:47,In Progress
+U042,S3160,Confirmation_Page,Submit,52,2025-06-01 11:07:45,In Progress
+U042,S3160,Internship_Listings,Visit,81,2025-06-01 11:08:33,In Progress
+U043,S2467,Home,Visit,27,2025-06-01 11:44:00,Completed
+U043,S2467,Application_Form,Scroll,15,2025-06-01 11:45:23,Completed
+U043,S2467,Internship_Detail,Visit,60,2025-06-01 11:46:34,Completed
+U043,S2467,Application_Form,Submit,79,2025-06-01 11:47:59,Completed
+U044,S4762,Application_Form,Submit,65,2025-06-01 10:37:00,Dropped
+U044,S4762,Confirmation_Page,Submit,97,2025-06-01 10:38:25,Dropped
+U044,S4762,Internship_Detail,Visit,43,2025-06-01 10:39:41,Dropped
+U045,S5820,Confirmation_Page,Click,20,2025-06-01 10:55:00,Dropped
+U045,S5820,Internship_Detail,Scroll,29,2025-06-01 10:56:29,Dropped
+U045,S5820,Internship_Detail,Click,30,2025-06-01 10:57:10,Dropped
+U046,S9472,Confirmation_Page,Exit,32,2025-06-01 12:11:00,Completed
+U046,S9472,Internship_Detail,Submit,107,2025-06-01 12:12:00,Completed
+U046,S9472,Internship_Listings,Visit,115,2025-06-01 12:13:19,Completed
+U046,S9472,Confirmation_Page,Exit,9,2025-06-01 12:13:52,Completed
+U047,S2667,Application_Form,Visit,55,2025-06-01 13:49:00,Completed
+U047,S2667,Home,Exit,44,2025-06-01 13:49:15,Completed
+U047,S2667,Application_Form,Submit,53,2025-06-01 13:50:20,Completed
+U048,S4853,Home,Submit,38,2025-06-01 10:26:00,Completed
+U048,S4853,Internship_Listings,Scroll,113,2025-06-01 10:27:22,Completed
+U048,S4853,Home,Submit,106,2025-06-01 10:28:22,Completed
+U048,S4853,Internship_Listings,Submit,50,2025-06-01 10:29:38,Completed
+U048,S4853,Application_Form,Scroll,110,2025-06-01 10:30:35,Completed
+U049,S9657,Application_Form,Visit,85,2025-06-01 09:22:00,In Progress
+U049,S9657,Confirmation_Page,Exit,98,2025-06-01 09:22:39,In Progress
+U049,S9657,Confirmation_Page,Exit,111,2025-06-01 09:23:55,In Progress
+U050,S4177,Home,Click,100,2025-06-01 10:15:00,Completed
+U050,S4177,Internship_Listings,Click,21,2025-06-01 10:16:24,Completed
+U050,S4177,Home,Click,73,2025-06-01 10:17:41,Completed
+U050,S4177,Home,Visit,5,2025-06-01 10:18:33,Completed
+U051,S8587,Internship_Listings,Submit,117,2025-06-01 13:55:00,Completed
+U051,S8587,Confirmation_Page,Submit,52,2025-06-01 13:55:21,Completed
+U051,S8587,Internship_Listings,Scroll,59,2025-06-01 13:56:25,Completed
+U051,S8587,Internship_Listings,Exit,31,2025-06-01 13:57:36,Completed
+U051,S8587,Application_Form,Submit,14,2025-06-01 13:58:35,Completed
+U052,S6603,Internship_Detail,Submit,50,2025-06-01 13:04:00,In Progress
+U052,S6603,Confirmation_Page,Exit,14,2025-06-01 13:04:31,In Progress
+U052,S6603,Application_Form,Submit,77,2025-06-01 13:05:22,In Progress
+U052,S6603,Internship_Listings,Scroll,83,2025-06-01 13:06:11,In Progress
+U053,S4029,Application_Form,Click,65,2025-06-01 13:19:00,In Progress
+U053,S4029,Application_Form,Submit,113,2025-06-01 13:20:29,In Progress
+U053,S4029,Home,Visit,106,2025-06-01 13:21:33,In Progress
+U054,S9413,Home,Exit,90,2025-06-01 11:11:00,Completed
+U054,S9413,Application_Form,Visit,105,2025-06-01 11:12:06,Completed
+U054,S9413,Confirmation_Page,Exit,63,2025-06-01 11:13:36,Completed
+U054,S9413,Confirmation_Page,Exit,32,2025-06-01 11:14:43,Completed
+U054,S9413,Internship_Detail,Click,119,2025-06-01 11:15:08,Completed
+U055,S4734,Internship_Listings,Scroll,96,2025-06-01 11:45:00,Dropped
+U055,S4734,Application_Form,Scroll,59,2025-06-01 11:46:00,Dropped
+U055,S4734,Internship_Listings,Visit,48,2025-06-01 11:47:04,Dropped
+U055,S4734,Internship_Detail,Click,24,2025-06-01 11:47:17,Dropped
+U056,S5529,Internship_Detail,Scroll,42,2025-06-01 10:03:00,Completed
+U056,S5529,Internship_Listings,Exit,56,2025-06-01 10:03:30,Completed
+U056,S5529,Home,Visit,53,2025-06-01 10:04:45,Completed
+U056,S5529,Home,Submit,79,2025-06-01 10:05:53,Completed
+U056,S5529,Application_Form,Visit,70,2025-06-01 10:06:38,Completed
+U056,S5529,Internship_Detail,Exit,49,2025-06-01 10:07:23,Completed
+U057,S3656,Application_Form,Scroll,17,2025-06-01 13:14:00,Dropped
+U057,S3656,Internship_Detail,Exit,32,2025-06-01 13:15:10,Dropped
+U057,S3656,Home,Exit,47,2025-06-01 13:16:38,Dropped
+U057,S3656,Internship_Detail,Visit,27,2025-06-01 13:17:12,Dropped
+U058,S3934,Home,Visit,29,2025-06-01 11:52:00,In Progress
+U058,S3934,Internship_Detail,Visit,50,2025-06-01 11:52:31,In Progress
+U058,S3934,Home,Visit,120,2025-06-01 11:53:17,In Progress
+U058,S3934,Home,Scroll,119,2025-06-01 11:53:51,In Progress
+U058,S3934,Internship_Listings,Exit,46,2025-06-01 11:54:28,In Progress
+U059,S9505,Application_Form,Click,70,2025-06-01 11:22:00,Dropped
+U059,S9505,Internship_Listings,Submit,21,2025-06-01 11:23:02,Dropped
+U059,S9505,Home,Click,34,2025-06-01 11:23:35,Dropped
+U059,S9505,Home,Exit,41,2025-06-01 11:24:06,Dropped
+U059,S9505,Application_Form,Scroll,85,2025-06-01 11:25:28,Dropped
+U060,S9617,Internship_Detail,Submit,16,2025-06-01 09:54:00,Completed
+U060,S9617,Application_Form,Scroll,50,2025-06-01 09:55:03,Completed
+U060,S9617,Home,Scroll,105,2025-06-01 09:55:43,Completed
+U060,S9617,Internship_Listings,Click,19,2025-06-01 09:56:00,Completed
+U060,S9617,Home,Click,33,2025-06-01 09:57:15,Completed
+U060,S9617,Internship_Listings,Visit,84,2025-06-01 09:57:34,Completed
+U061,S3632,Confirmation_Page,Scroll,79,2025-06-01 10:48:00,Dropped
+U061,S3632,Home,Exit,66,2025-06-01 10:49:17,Dropped
+U061,S3632,Application_Form,Submit,37,2025-06-01 10:49:48,Dropped
+U061,S3632,Home,Submit,10,2025-06-01 10:50:59,Dropped
+U061,S3632,Application_Form,Exit,23,2025-06-01 10:52:00,Dropped
+U061,S3632,Application_Form,Click,50,2025-06-01 10:52:55,Dropped
+U062,S3002,Application_Form,Scroll,105,2025-06-01 13:03:00,In Progress
+U062,S3002,Confirmation_Page,Submit,30,2025-06-01 13:03:14,In Progress
+U062,S3002,Internship_Detail,Submit,70,2025-06-01 13:04:30,In Progress
+U062,S3002,Application_Form,Submit,78,2025-06-01 13:05:23,In Progress
+U062,S3002,Confirmation_Page,Visit,79,2025-06-01 13:06:12,In Progress
+U062,S3002,Application_Form,Exit,19,2025-06-01 13:07:26,In Progress
+U063,S2497,Application_Form,Scroll,82,2025-06-01 09:57:00,Dropped
+U063,S2497,Internship_Listings,Visit,89,2025-06-01 09:57:44,Dropped
+U063,S2497,Internship_Detail,Scroll,20,2025-06-01 09:58:31,Dropped
+U063,S2497,Application_Form,Scroll,39,2025-06-01 09:59:18,Dropped
+U063,S2497,Internship_Detail,Scroll,87,2025-06-01 10:00:07,Dropped
+U063,S2497,Confirmation_Page,Submit,77,2025-06-01 10:01:33,Dropped
+U064,S7941,Internship_Detail,Submit,5,2025-06-01 09:24:00,Dropped
+U064,S7941,Internship_Listings,Visit,91,2025-06-01 09:24:49,Dropped
+U064,S7941,Home,Submit,47,2025-06-01 09:25:15,Dropped
+U065,S3478,Internship_Listings,Exit,60,2025-06-01 12:50:00,In Progress
+U065,S3478,Home,Submit,108,2025-06-01 12:51:16,In Progress
+U065,S3478,Internship_Listings,Exit,111,2025-06-01 12:51:28,In Progress
+U065,S3478,Home,Scroll,9,2025-06-01 12:52:41,In Progress
+U066,S5708,Confirmation_Page,Exit,13,2025-06-01 10:49:00,Completed
+U066,S5708,Internship_Detail,Submit,102,2025-06-01 10:49:25,Completed
+U066,S5708,Home,Exit,42,2025-06-01 10:50:01,Completed
+U067,S1953,Confirmation_Page,Click,87,2025-06-01 09:41:00,Completed
+U067,S1953,Home,Scroll,43,2025-06-01 09:41:55,Completed
+U067,S1953,Internship_Detail,Visit,41,2025-06-01 09:43:10,Completed
+U067,S1953,Home,Submit,67,2025-06-01 09:44:11,Completed
+U068,S8942,Home,Submit,100,2025-06-01 11:52:00,Completed
+U068,S8942,Internship_Detail,Click,75,2025-06-01 11:53:14,Completed
+U068,S8942,Home,Submit,84,2025-06-01 11:54:29,Completed
+U068,S8942,Internship_Detail,Scroll,74,2025-06-01 11:55:15,Completed
+U069,S5849,Internship_Listings,Click,99,2025-06-01 13:47:00,Dropped
+U069,S5849,Confirmation_Page,Visit,101,2025-06-01 13:47:42,Dropped
+U069,S5849,Home,Visit,40,2025-06-01 13:48:13,Dropped
+U070,S6757,Internship_Detail,Visit,13,2025-06-01 10:17:00,In Progress
+U070,S6757,Confirmation_Page,Exit,9,2025-06-01 10:18:22,In Progress
+U070,S6757,Confirmation_Page,Submit,40,2025-06-01 10:18:38,In Progress
+U070,S6757,Internship_Detail,Exit,65,2025-06-01 10:19:12,In Progress
+U071,S8425,Internship_Listings,Scroll,108,2025-06-01 10:55:00,In Progress
+U071,S8425,Application_Form,Visit,51,2025-06-01 10:55:24,In Progress
+U071,S8425,Application_Form,Exit,32,2025-06-01 10:56:42,In Progress
+U071,S8425,Confirmation_Page,Click,44,2025-06-01 10:57:50,In Progress
+U071,S8425,Home,Exit,76,2025-06-01 10:58:32,In Progress
+U071,S8425,Internship_Detail,Click,80,2025-06-01 10:59:13,In Progress
+U072,S6063,Internship_Detail,Visit,42,2025-06-01 09:46:00,In Progress
+U072,S6063,Internship_Listings,Submit,22,2025-06-01 09:46:15,In Progress
+U072,S6063,Home,Exit,16,2025-06-01 09:46:40,In Progress
+U072,S6063,Home,Click,29,2025-06-01 09:48:03,In Progress
+U072,S6063,Home,Click,98,2025-06-01 09:48:56,In Progress
+U073,S6913,Internship_Detail,Visit,61,2025-06-01 12:22:00,Completed
+U073,S6913,Internship_Detail,Visit,103,2025-06-01 12:23:04,Completed
+U073,S6913,Internship_Listings,Submit,110,2025-06-01 12:24:20,Completed
+U073,S6913,Application_Form,Visit,83,2025-06-01 12:25:31,Completed
+U074,S4099,Internship_Detail,Visit,114,2025-06-01 12:17:00,In Progress
+U074,S4099,Internship_Detail,Submit,120,2025-06-01 12:17:52,In Progress
+U074,S4099,Internship_Listings,Submit,35,2025-06-01 12:18:27,In Progress
+U074,S4099,Internship_Listings,Submit,7,2025-06-01 12:19:24,In Progress
+U074,S4099,Home,Exit,68,2025-06-01 12:20:50,In Progress
+U075,S9358,Internship_Detail,Visit,7,2025-06-01 11:04:00,In Progress
+U075,S9358,Internship_Detail,Exit,54,2025-06-01 11:04:21,In Progress
+U075,S9358,Application_Form,Exit,109,2025-06-01 11:05:49,In Progress
+U075,S9358,Internship_Detail,Exit,70,2025-06-01 11:07:16,In Progress
+U075,S9358,Home,Exit,114,2025-06-01 11:07:29,In Progress
+U076,S7418,Internship_Detail,Visit,13,2025-06-01 12:31:00,Dropped
+U076,S7418,Home,Submit,73,2025-06-01 12:31:29,Dropped
+U076,S7418,Internship_Detail,Submit,33,2025-06-01 12:31:49,Dropped
+U076,S7418,Application_Form,Visit,21,2025-06-01 12:32:27,Dropped
+U076,S7418,Application_Form,Submit,103,2025-06-01 12:33:15,Dropped
+U076,S7418,Home,Click,113,2025-06-01 12:34:09,Dropped
+U077,S3457,Confirmation_Page,Exit,8,2025-06-01 11:45:00,In Progress
+U077,S3457,Application_Form,Scroll,102,2025-06-01 11:46:21,In Progress
+U077,S3457,Home,Submit,49,2025-06-01 11:47:04,In Progress
+U078,S7000,Application_Form,Click,107,2025-06-01 11:40:00,In Progress
+U078,S7000,Internship_Detail,Exit,96,2025-06-01 11:41:12,In Progress
+U078,S7000,Internship_Detail,Visit,15,2025-06-01 11:41:47,In Progress
+U078,S7000,Internship_Listings,Submit,66,2025-06-01 11:42:17,In Progress
+U079,S2920,Internship_Detail,Click,29,2025-06-01 10:47:00,Completed
+U079,S2920,Confirmation_Page,Submit,83,2025-06-01 10:47:10,Completed
+U079,S2920,Internship_Detail,Exit,34,2025-06-01 10:47:44,Completed
+U079,S2920,Application_Form,Submit,40,2025-06-01 10:48:06,Completed
+U079,S2920,Internship_Listings,Visit,20,2025-06-01 10:49:02,Completed
+U079,S2920,Confirmation_Page,Submit,104,2025-06-01 10:49:18,Completed
+U080,S3546,Home,Click,22,2025-06-01 10:54:00,In Progress
+U080,S3546,Confirmation_Page,Click,116,2025-06-01 10:55:07,In Progress
+U080,S3546,Application_Form,Scroll,92,2025-06-01 10:55:25,In Progress
+U080,S3546,Confirmation_Page,Exit,78,2025-06-01 10:55:37,In Progress
+U080,S3546,Home,Scroll,55,2025-06-01 10:56:02,In Progress
+U081,S6459,Application_Form,Visit,18,2025-06-01 09:18:00,Dropped
+U081,S6459,Application_Form,Scroll,43,2025-06-01 09:18:54,Dropped
+U081,S6459,Confirmation_Page,Click,13,2025-06-01 09:20:17,Dropped
+U082,S3948,Home,Scroll,8,2025-06-01 13:43:00,Dropped
+U082,S3948,Internship_Listings,Submit,17,2025-06-01 13:43:23,Dropped
+U082,S3948,Internship_Listings,Submit,79,2025-06-01 13:44:25,Dropped
+U083,S8805,Internship_Listings,Visit,26,2025-06-01 12:31:00,Dropped
+U083,S8805,Application_Form,Submit,79,2025-06-01 12:31:19,Dropped
+U083,S8805,Application_Form,Submit,100,2025-06-01 12:32:28,Dropped
+U083,S8805,Home,Click,77,2025-06-01 12:33:10,Dropped
+U084,S5860,Internship_Listings,Exit,9,2025-06-01 12:04:00,In Progress
+U084,S5860,Confirmation_Page,Visit,43,2025-06-01 12:05:20,In Progress
+U084,S5860,Home,Exit,77,2025-06-01 12:06:38,In Progress
+U084,S5860,Confirmation_Page,Scroll,25,2025-06-01 12:07:41,In Progress
+U085,S3423,Internship_Listings,Scroll,42,2025-06-01 10:40:00,Completed
+U085,S3423,Internship_Detail,Scroll,33,2025-06-01 10:41:09,Completed
+U085,S3423,Confirmation_Page,Exit,19,2025-06-01 10:41:44,Completed
+U085,S3423,Internship_Detail,Submit,81,2025-06-01 10:42:51,Completed
+U086,S9105,Confirmation_Page,Visit,16,2025-06-01 11:10:00,In Progress
+U086,S9105,Application_Form,Click,12,2025-06-01 11:10:34,In Progress
+U086,S9105,Home,Visit,100,2025-06-01 11:11:20,In Progress
+U087,S7628,Internship_Listings,Scroll,44,2025-06-01 11:03:00,Completed
+U087,S7628,Confirmation_Page,Click,25,2025-06-01 11:03:33,Completed
+U087,S7628,Home,Visit,43,2025-06-01 11:03:56,Completed
+U087,S7628,Confirmation_Page,Visit,112,2025-06-01 11:05:16,Completed
+U088,S8400,Internship_Listings,Scroll,19,2025-06-01 12:08:00,Dropped
+U088,S8400,Application_Form,Scroll,31,2025-06-01 12:09:05,Dropped
+U088,S8400,Internship_Detail,Click,79,2025-06-01 12:10:07,Dropped
+U088,S8400,Confirmation_Page,Visit,61,2025-06-01 12:11:12,Dropped
+U089,S5865,Internship_Listings,Submit,32,2025-06-01 11:29:00,Dropped
+U089,S5865,Application_Form,Submit,21,2025-06-01 11:29:38,Dropped
+U089,S5865,Internship_Detail,Submit,67,2025-06-01 11:30:54,Dropped
+U089,S5865,Confirmation_Page,Visit,17,2025-06-01 11:32:12,Dropped
+U089,S5865,Home,Submit,79,2025-06-01 11:32:35,Dropped
+U090,S5426,Home,Click,101,2025-06-01 10:40:00,In Progress
+U090,S5426,Application_Form,Submit,51,2025-06-01 10:40:45,In Progress
+U090,S5426,Confirmation_Page,Submit,26,2025-06-01 10:41:12,In Progress
+U090,S5426,Home,Submit,20,2025-06-01 10:41:28,In Progress
+U090,S5426,Home,Submit,68,2025-06-01 10:41:55,In Progress
+U091,S1277,Internship_Detail,Visit,21,2025-06-01 10:25:00,Completed
+U091,S1277,Application_Form,Visit,77,2025-06-01 10:26:19,Completed
+U091,S1277,Internship_Listings,Submit,93,2025-06-01 10:26:50,Completed
+U091,S1277,Home,Exit,65,2025-06-01 10:28:11,Completed
+U091,S1277,Application_Form,Submit,96,2025-06-01 10:29:04,Completed
+U092,S1443,Confirmation_Page,Visit,32,2025-06-01 12:53:00,Completed
+U092,S1443,Internship_Detail,Submit,53,2025-06-01 12:53:59,Completed
+U092,S1443,Internship_Listings,Exit,43,2025-06-01 12:55:06,Completed
+U092,S1443,Confirmation_Page,Click,97,2025-06-01 12:56:18,Completed
+U092,S1443,Internship_Detail,Exit,104,2025-06-01 12:57:35,Completed
+U092,S1443,Home,Submit,20,2025-06-01 12:58:57,Completed
+U093,S7306,Internship_Listings,Click,9,2025-06-01 13:01:00,In Progress
+U093,S7306,Internship_Detail,Scroll,94,2025-06-01 13:01:46,In Progress
+U093,S7306,Internship_Listings,Submit,20,2025-06-01 13:02:10,In Progress
+U093,S7306,Application_Form,Visit,92,2025-06-01 13:02:51,In Progress
+U094,S9135,Home,Submit,105,2025-06-01 13:32:00,Dropped
+U094,S9135,Internship_Detail,Click,65,2025-06-01 13:32:22,Dropped
+U094,S9135,Internship_Detail,Exit,118,2025-06-01 13:32:56,Dropped
+U094,S9135,Confirmation_Page,Submit,54,2025-06-01 13:34:02,Dropped
+U094,S9135,Internship_Listings,Scroll,19,2025-06-01 13:35:10,Dropped
+U095,S9992,Confirmation_Page,Submit,34,2025-06-01 11:23:00,In Progress
+U095,S9992,Internship_Listings,Scroll,100,2025-06-01 11:23:18,In Progress
+U095,S9992,Internship_Detail,Click,55,2025-06-01 11:24:01,In Progress
+U096,S6806,Confirmation_Page,Scroll,104,2025-06-01 13:31:00,In Progress
+U096,S6806,Home,Exit,74,2025-06-01 13:32:01,In Progress
+U096,S6806,Confirmation_Page,Scroll,74,2025-06-01 13:32:24,In Progress
+U096,S6806,Confirmation_Page,Visit,74,2025-06-01 13:33:10,In Progress
+U096,S6806,Internship_Listings,Click,44,2025-06-01 13:33:52,In Progress
+U097,S3334,Internship_Detail,Click,58,2025-06-01 11:05:00,In Progress
+U097,S3334,Application_Form,Visit,99,2025-06-01 11:05:52,In Progress
+U097,S3334,Application_Form,Submit,22,2025-06-01 11:06:13,In Progress
+U098,S5480,Home,Submit,8,2025-06-01 10:59:00,In Progress
+U098,S5480,Home,Exit,77,2025-06-01 11:00:00,In Progress
+U098,S5480,Application_Form,Exit,50,2025-06-01 11:00:45,In Progress
+U098,S5480,Internship_Detail,Click,109,2025-06-01 11:01:39,In Progress
+U099,S5583,Home,Visit,47,2025-06-01 10:45:00,Completed
+U099,S5583,Confirmation_Page,Scroll,31,2025-06-01 10:45:22,Completed
+U099,S5583,Internship_Listings,Click,69,2025-06-01 10:46:17,Completed
+U099,S5583,Confirmation_Page,Scroll,17,2025-06-01 10:46:27,Completed
+U099,S5583,Internship_Listings,Scroll,101,2025-06-01 10:47:31,Completed
+U099,S5583,Application_Form,Click,105,2025-06-01 10:48:14,Completed
+U100,S1419,Internship_Detail,Scroll,114,2025-06-01 09:55:00,Completed
+U100,S1419,Internship_Listings,Exit,22,2025-06-01 09:55:12,Completed
+U100,S1419,Internship_Listings,Visit,47,2025-06-01 09:56:21,Completed
+U101,S3003,Internship_Listings,Click,69,2025-06-01 12:57:00,In Progress
+U101,S3003,Home,Exit,19,2025-06-01 12:57:46,In Progress
+U101,S3003,Confirmation_Page,Exit,117,2025-06-01 12:58:53,In Progress
+U101,S3003,Application_Form,Scroll,6,2025-06-01 13:00:16,In Progress
+U102,S3263,Application_Form,Click,115,2025-06-01 09:57:00,In Progress
+U102,S3263,Home,Submit,89,2025-06-01 09:57:21,In Progress
+U102,S3263,Confirmation_Page,Click,8,2025-06-01 09:58:48,In Progress
+U102,S3263,Internship_Listings,Exit,47,2025-06-01 09:59:57,In Progress
+U102,S3263,Confirmation_Page,Scroll,18,2025-06-01 10:00:26,In Progress
+U102,S3263,Home,Scroll,51,2025-06-01 10:00:49,In Progress
+U103,S6864,Confirmation_Page,Exit,85,2025-06-01 09:57:00,Dropped
+U103,S6864,Home,Submit,65,2025-06-01 09:58:11,Dropped
+U103,S6864,Internship_Detail,Scroll,50,2025-06-01 09:59:31,Dropped
+U103,S6864,Internship_Listings,Click,96,2025-06-01 10:00:47,Dropped
+U104,S6116,Internship_Listings,Visit,87,2025-06-01 12:17:00,In Progress
+U104,S6116,Home,Click,47,2025-06-01 12:17:38,In Progress
+U104,S6116,Home,Exit,88,2025-06-01 12:18:24,In Progress
+U105,S9799,Home,Exit,81,2025-06-01 11:30:00,In Progress
+U105,S9799,Internship_Detail,Visit,113,2025-06-01 11:31:07,In Progress
+U105,S9799,Internship_Listings,Submit,71,2025-06-01 11:32:23,In Progress
+U105,S9799,Internship_Listings,Submit,79,2025-06-01 11:33:36,In Progress
+U105,S9799,Internship_Listings,Visit,96,2025-06-01 11:33:49,In Progress
+U105,S9799,Internship_Listings,Click,67,2025-06-01 11:34:53,In Progress
+U106,S2312,Internship_Detail,Submit,61,2025-06-01 09:57:00,In Progress
+U106,S2312,Internship_Detail,Exit,57,2025-06-01 09:58:22,In Progress
+U106,S2312,Internship_Detail,Submit,111,2025-06-01 09:59:08,In Progress
+U107,S8551,Internship_Detail,Scroll,87,2025-06-01 11:20:00,Dropped
+U107,S8551,Home,Submit,26,2025-06-01 11:20:15,Dropped
+U107,S8551,Internship_Detail,Visit,95,2025-06-01 11:20:58,Dropped
+U107,S8551,Internship_Listings,Submit,54,2025-06-01 11:21:30,Dropped
+U107,S8551,Home,Submit,31,2025-06-01 11:22:04,Dropped
+U108,S7861,Internship_Listings,Visit,28,2025-06-01 11:03:00,Completed
+U108,S7861,Confirmation_Page,Click,113,2025-06-01 11:04:08,Completed
+U108,S7861,Internship_Listings,Click,77,2025-06-01 11:04:30,Completed
+U108,S7861,Internship_Listings,Scroll,91,2025-06-01 11:05:03,Completed
+U108,S7861,Application_Form,Scroll,112,2025-06-01 11:05:24,Completed
+U109,S1945,Internship_Listings,Visit,28,2025-06-01 12:33:00,Dropped
+U109,S1945,Home,Visit,105,2025-06-01 12:33:19,Dropped
+U109,S1945,Internship_Listings,Click,49,2025-06-01 12:34:41,Dropped
+U110,S7782,Confirmation_Page,Visit,64,2025-06-01 13:34:00,In Progress
+U110,S7782,Internship_Listings,Exit,118,2025-06-01 13:34:22,In Progress
+U110,S7782,Home,Submit,94,2025-06-01 13:35:16,In Progress
+U110,S7782,Internship_Detail,Exit,6,2025-06-01 13:35:26,In Progress
+U110,S7782,Application_Form,Exit,40,2025-06-01 13:36:28,In Progress
+U111,S9805,Application_Form,Submit,93,2025-06-01 10:22:00,Dropped
+U111,S9805,Application_Form,Visit,60,2025-06-01 10:23:10,Dropped
+U111,S9805,Internship_Detail,Click,7,2025-06-01 10:23:24,Dropped
+U111,S9805,Home,Exit,65,2025-06-01 10:23:56,Dropped
+U111,S9805,Application_Form,Scroll,111,2025-06-01 10:24:48,Dropped
+U112,S3650,Home,Submit,20,2025-06-01 11:21:00,Completed
+U112,S3650,Home,Exit,58,2025-06-01 11:21:30,Completed
+U112,S3650,Internship_Detail,Click,60,2025-06-01 11:22:45,Completed
+U112,S3650,Internship_Detail,Submit,12,2025-06-01 11:22:56,Completed
+U113,S2380,Internship_Detail,Submit,40,2025-06-01 13:19:00,Completed
+U113,S2380,Home,Submit,116,2025-06-01 13:19:13,Completed
+U113,S2380,Application_Form,Visit,12,2025-06-01 13:19:56,Completed
+U113,S2380,Internship_Listings,Exit,55,2025-06-01 13:20:19,Completed
+U114,S7299,Application_Form,Scroll,29,2025-06-01 10:05:00,In Progress
+U114,S7299,Application_Form,Visit,95,2025-06-01 10:05:54,In Progress
+U114,S7299,Internship_Detail,Visit,60,2025-06-01 10:07:03,In Progress
+U114,S7299,Application_Form,Click,70,2025-06-01 10:07:55,In Progress
+U114,S7299,Internship_Detail,Submit,26,2025-06-01 10:08:06,In Progress
+U114,S7299,Internship_Detail,Scroll,101,2025-06-01 10:08:42,In Progress
+U115,S3107,Application_Form,Submit,102,2025-06-01 09:05:00,In Progress
+U115,S3107,Home,Submit,68,2025-06-01 09:06:23,In Progress
+U115,S3107,Confirmation_Page,Exit,61,2025-06-01 09:07:31,In Progress
+U116,S3319,Internship_Listings,Visit,29,2025-06-01 10:21:00,In Progress
+U116,S3319,Internship_Listings,Scroll,30,2025-06-01 10:21:53,In Progress
+U116,S3319,Internship_Listings,Exit,8,2025-06-01 10:22:26,In Progress
+U116,S3319,Internship_Listings,Scroll,17,2025-06-01 10:22:38,In Progress
+U116,S3319,Application_Form,Submit,15,2025-06-01 10:23:42,In Progress
+U117,S3594,Confirmation_Page,Submit,111,2025-06-01 12:18:00,In Progress
+U117,S3594,Internship_Detail,Submit,30,2025-06-01 12:18:28,In Progress
+U117,S3594,Internship_Listings,Visit,47,2025-06-01 12:19:17,In Progress
+U117,S3594,Confirmation_Page,Click,28,2025-06-01 12:19:46,In Progress
+U118,S8048,Home,Scroll,101,2025-06-01 10:21:00,Completed
+U118,S8048,Internship_Listings,Click,81,2025-06-01 10:22:20,Completed
+U118,S8048,Confirmation_Page,Visit,82,2025-06-01 10:22:47,Completed
+U118,S8048,Application_Form,Click,91,2025-06-01 10:23:14,Completed
+U119,S4142,Confirmation_Page,Visit,97,2025-06-01 09:49:00,In Progress
+U119,S4142,Home,Visit,11,2025-06-01 09:50:20,In Progress
+U119,S4142,Internship_Detail,Exit,66,2025-06-01 09:51:50,In Progress
+U119,S4142,Internship_Detail,Click,28,2025-06-01 09:52:43,In Progress
+U120,S8989,Internship_Listings,Click,120,2025-06-01 13:48:00,Completed
+U120,S8989,Internship_Detail,Click,109,2025-06-01 13:48:18,Completed
+U120,S8989,Application_Form,Submit,16,2025-06-01 13:49:37,Completed
+U120,S8989,Internship_Listings,Visit,13,2025-06-01 13:50:11,Completed
+U121,S9806,Internship_Detail,Submit,119,2025-06-01 10:39:00,Dropped
+U121,S9806,Internship_Detail,Exit,77,2025-06-01 10:39:27,Dropped
+U121,S9806,Confirmation_Page,Click,52,2025-06-01 10:40:05,Dropped
+U122,S3541,Application_Form,Submit,68,2025-06-01 10:52:00,Completed
+U122,S3541,Confirmation_Page,Click,101,2025-06-01 10:52:59,Completed
+U122,S3541,Confirmation_Page,Exit,37,2025-06-01 10:53:42,Completed
+U122,S3541,Internship_Listings,Scroll,28,2025-06-01 10:54:07,Completed
+U123,S1601,Confirmation_Page,Submit,26,2025-06-01 09:45:00,Completed
+U123,S1601,Internship_Listings,Submit,34,2025-06-01 09:46:01,Completed
+U123,S1601,Internship_Detail,Exit,39,2025-06-01 09:46:19,Completed
+U123,S1601,Home,Exit,98,2025-06-01 09:47:37,Completed
+U123,S1601,Application_Form,Visit,120,2025-06-01 09:48:32,Completed
+U123,S1601,Home,Exit,6,2025-06-01 09:49:41,Completed
+U124,S3219,Application_Form,Visit,74,2025-06-01 10:53:00,In Progress
+U124,S3219,Internship_Listings,Exit,25,2025-06-01 10:53:55,In Progress
+U124,S3219,Internship_Listings,Click,117,2025-06-01 10:54:16,In Progress
+U125,S9314,Application_Form,Submit,50,2025-06-01 10:36:00,Completed
+U125,S9314,Internship_Detail,Visit,79,2025-06-01 10:37:09,Completed
+U125,S9314,Home,Exit,56,2025-06-01 10:38:32,Completed
+U126,S1836,Confirmation_Page,Scroll,15,2025-06-01 13:57:00,Dropped
+U126,S1836,Home,Click,88,2025-06-01 13:58:07,Dropped
+U126,S1836,Internship_Detail,Exit,107,2025-06-01 13:58:50,Dropped
+U126,S1836,Confirmation_Page,Submit,32,2025-06-01 14:00:06,Dropped
+U127,S5830,Confirmation_Page,Click,87,2025-06-01 10:21:00,Dropped
+U127,S5830,Confirmation_Page,Visit,35,2025-06-01 10:21:30,Dropped
+U127,S5830,Application_Form,Click,88,2025-06-01 10:22:35,Dropped
+U128,S9168,Internship_Detail,Scroll,77,2025-06-01 12:14:00,Dropped
+U128,S9168,Application_Form,Visit,27,2025-06-01 12:15:03,Dropped
+U128,S9168,Application_Form,Submit,46,2025-06-01 12:15:53,Dropped
+U128,S9168,Confirmation_Page,Scroll,52,2025-06-01 12:16:08,Dropped
+U128,S9168,Internship_Listings,Scroll,92,2025-06-01 12:16:47,Dropped
+U128,S9168,Confirmation_Page,Exit,29,2025-06-01 12:17:32,Dropped
+U129,S5307,Internship_Detail,Exit,94,2025-06-01 10:59:00,Dropped
+U129,S5307,Application_Form,Visit,113,2025-06-01 10:59:43,Dropped
+U129,S5307,Confirmation_Page,Submit,40,2025-06-01 10:59:54,Dropped
+U130,S4557,Application_Form,Visit,116,2025-06-01 12:22:00,In Progress
+U130,S4557,Internship_Listings,Click,90,2025-06-01 12:22:34,In Progress
+U130,S4557,Confirmation_Page,Exit,59,2025-06-01 12:24:01,In Progress
+U130,S4557,Confirmation_Page,Scroll,80,2025-06-01 12:24:14,In Progress
+U131,S4598,Internship_Detail,Visit,103,2025-06-01 10:15:00,In Progress
+U131,S4598,Application_Form,Click,40,2025-06-01 10:15:51,In Progress
+U131,S4598,Home,Scroll,83,2025-06-01 10:16:25,In Progress
+U131,S4598,Confirmation_Page,Scroll,99,2025-06-01 10:17:37,In Progress
+U131,S4598,Application_Form,Visit,53,2025-06-01 10:18:55,In Progress
+U132,S8581,Application_Form,Submit,86,2025-06-01 09:16:00,In Progress
+U132,S8581,Internship_Listings,Submit,103,2025-06-01 09:16:27,In Progress
+U132,S8581,Application_Form,Exit,118,2025-06-01 09:16:43,In Progress
+U132,S8581,Confirmation_Page,Click,78,2025-06-01 09:17:28,In Progress
+U132,S8581,Internship_Detail,Exit,41,2025-06-01 09:18:46,In Progress
+U133,S6835,Internship_Detail,Exit,94,2025-06-01 11:04:00,In Progress
+U133,S6835,Application_Form,Exit,109,2025-06-01 11:04:16,In Progress
+U133,S6835,Home,Submit,20,2025-06-01 11:05:45,In Progress
+U134,S5063,Confirmation_Page,Submit,40,2025-06-01 12:58:00,Dropped
+U134,S5063,Internship_Listings,Scroll,32,2025-06-01 12:58:39,Dropped
+U134,S5063,Internship_Listings,Click,35,2025-06-01 12:59:25,Dropped
+U134,S5063,Home,Scroll,44,2025-06-01 13:00:24,Dropped
+U134,S5063,Confirmation_Page,Scroll,38,2025-06-01 13:01:13,Dropped
+U135,S9746,Confirmation_Page,Exit,43,2025-06-01 10:07:00,In Progress
+U135,S9746,Home,Visit,47,2025-06-01 10:08:08,In Progress
+U135,S9746,Internship_Listings,Scroll,11,2025-06-01 10:08:25,In Progress
+U135,S9746,Application_Form,Visit,96,2025-06-01 10:08:35,In Progress
+U135,S9746,Application_Form,Submit,82,2025-06-01 10:09:21,In Progress
+U136,S1432,Internship_Detail,Exit,107,2025-06-01 12:19:00,In Progress
+U136,S1432,Internship_Listings,Submit,60,2025-06-01 12:20:21,In Progress
+U136,S1432,Application_Form,Submit,73,2025-06-01 12:20:59,In Progress
+U136,S1432,Application_Form,Click,62,2025-06-01 12:21:33,In Progress
+U137,S5237,Application_Form,Scroll,90,2025-06-01 09:10:00,Completed
+U137,S5237,Confirmation_Page,Submit,37,2025-06-01 09:10:47,Completed
+U137,S5237,Confirmation_Page,Click,22,2025-06-01 09:11:28,Completed
+U137,S5237,Internship_Listings,Submit,29,2025-06-01 09:12:21,Completed
+U137,S5237,Internship_Listings,Scroll,66,2025-06-01 09:13:11,Completed
+U137,S5237,Confirmation_Page,Submit,96,2025-06-01 09:13:22,Completed
+U138,S1369,Application_Form,Scroll,75,2025-06-01 11:48:00,In Progress
+U138,S1369,Application_Form,Click,5,2025-06-01 11:48:41,In Progress
+U138,S1369,Internship_Detail,Exit,96,2025-06-01 11:50:11,In Progress
+U138,S1369,Internship_Detail,Visit,100,2025-06-01 11:51:31,In Progress
+U139,S6692,Internship_Detail,Submit,75,2025-06-01 11:46:00,Completed
+U139,S6692,Internship_Detail,Visit,105,2025-06-01 11:46:38,Completed
+U139,S6692,Application_Form,Click,105,2025-06-01 11:47:58,Completed
+U139,S6692,Confirmation_Page,Click,76,2025-06-01 11:49:22,Completed
+U140,S4805,Home,Scroll,103,2025-06-01 13:33:00,Completed
+U140,S4805,Confirmation_Page,Click,75,2025-06-01 13:34:17,Completed
+U140,S4805,Confirmation_Page,Exit,95,2025-06-01 13:35:12,Completed
+U140,S4805,Internship_Detail,Click,77,2025-06-01 13:35:45,Completed
+U140,S4805,Home,Submit,116,2025-06-01 13:36:26,Completed
+U140,S4805,Home,Click,58,2025-06-01 13:37:53,Completed
+U141,S4605,Application_Form,Click,31,2025-06-01 10:28:00,Completed
+U141,S4605,Home,Scroll,45,2025-06-01 10:29:03,Completed
+U141,S4605,Confirmation_Page,Scroll,113,2025-06-01 10:29:49,Completed
+U141,S4605,Internship_Listings,Submit,17,2025-06-01 10:30:33,Completed
+U141,S4605,Home,Click,103,2025-06-01 10:31:31,Completed
+U142,S2467,Confirmation_Page,Visit,63,2025-06-01 10:32:00,Completed
+U142,S2467,Internship_Listings,Exit,91,2025-06-01 10:33:10,Completed
+U142,S2467,Internship_Listings,Scroll,74,2025-06-01 10:34:07,Completed
+U142,S2467,Internship_Detail,Visit,19,2025-06-01 10:35:17,Completed
+U142,S2467,Confirmation_Page,Exit,10,2025-06-01 10:35:47,Completed
+U143,S9372,Application_Form,Visit,31,2025-06-01 13:32:00,In Progress
+U143,S9372,Confirmation_Page,Submit,23,2025-06-01 13:32:10,In Progress
+U143,S9372,Internship_Listings,Submit,58,2025-06-01 13:32:26,In Progress
+U144,S9388,Home,Click,107,2025-06-01 10:45:00,In Progress
+U144,S9388,Home,Visit,108,2025-06-01 10:46:11,In Progress
+U144,S9388,Home,Scroll,42,2025-06-01 10:47:30,In Progress
+U145,S1064,Home,Scroll,26,2025-06-01 13:16:00,In Progress
+U145,S1064,Home,Submit,75,2025-06-01 13:17:12,In Progress
+U145,S1064,Confirmation_Page,Scroll,40,2025-06-01 13:18:32,In Progress
+U146,S7607,Home,Submit,104,2025-06-01 12:42:00,In Progress
+U146,S7607,Internship_Detail,Scroll,47,2025-06-01 12:42:54,In Progress
+U146,S7607,Internship_Detail,Submit,17,2025-06-01 12:43:41,In Progress
+U147,S1441,Internship_Detail,Exit,62,2025-06-01 13:10:00,In Progress
+U147,S1441,Internship_Detail,Visit,62,2025-06-01 13:10:48,In Progress
+U147,S1441,Internship_Detail,Visit,23,2025-06-01 13:11:33,In Progress
+U147,S1441,Internship_Listings,Click,33,2025-06-01 13:12:51,In Progress
+U147,S1441,Internship_Detail,Exit,19,2025-06-01 13:13:52,In Progress
+U148,S2732,Internship_Listings,Click,44,2025-06-01 09:32:00,In Progress
+U148,S2732,Application_Form,Click,112,2025-06-01 09:33:01,In Progress
+U148,S2732,Internship_Detail,Exit,92,2025-06-01 09:34:01,In Progress
+U149,S4062,Internship_Listings,Visit,38,2025-06-01 12:37:00,Completed
+U149,S4062,Home,Click,26,2025-06-01 12:37:36,Completed
+U149,S4062,Internship_Listings,Exit,50,2025-06-01 12:39:03,Completed
+U149,S4062,Internship_Listings,Scroll,120,2025-06-01 12:40:30,Completed
+U149,S4062,Confirmation_Page,Click,46,2025-06-01 12:41:35,Completed
+U149,S4062,Application_Form,Exit,8,2025-06-01 12:42:58,Completed
+U150,S6031,Home,Exit,42,2025-06-01 11:00:00,In Progress
+U150,S6031,Home,Exit,19,2025-06-01 11:00:49,In Progress
+U150,S6031,Internship_Listings,Click,9,2025-06-01 11:01:00,In Progress
+U151,S7508,Confirmation_Page,Exit,79,2025-06-01 13:47:00,In Progress
+U151,S7508,Internship_Detail,Exit,55,2025-06-01 13:47:39,In Progress
+U151,S7508,Internship_Detail,Click,31,2025-06-01 13:48:07,In Progress
+U151,S7508,Confirmation_Page,Scroll,31,2025-06-01 13:48:25,In Progress
+U151,S7508,Internship_Listings,Visit,28,2025-06-01 13:48:44,In Progress
+U151,S7508,Confirmation_Page,Click,73,2025-06-01 13:48:54,In Progress
+U152,S4731,Confirmation_Page,Submit,117,2025-06-01 09:28:00,Completed
+U152,S4731,Internship_Listings,Exit,5,2025-06-01 09:29:16,Completed
+U152,S4731,Home,Exit,113,2025-06-01 09:30:35,Completed
+U152,S4731,Confirmation_Page,Visit,50,2025-06-01 09:31:12,Completed
+U152,S4731,Internship_Listings,Click,61,2025-06-01 09:32:06,Completed
+U152,S4731,Internship_Detail,Submit,96,2025-06-01 09:33:35,Completed
+U153,S8449,Home,Click,73,2025-06-01 12:58:00,Completed
+U153,S8449,Internship_Detail,Click,18,2025-06-01 12:59:20,Completed
+U153,S8449,Internship_Detail,Click,15,2025-06-01 13:00:28,Completed
+U153,S8449,Internship_Listings,Click,10,2025-06-01 13:00:49,Completed
+U154,S3610,Internship_Detail,Submit,16,2025-06-01 11:22:00,In Progress
+U154,S3610,Internship_Detail,Click,103,2025-06-01 11:22:58,In Progress
+U154,S3610,Internship_Listings,Click,81,2025-06-01 11:23:49,In Progress
+U154,S3610,Application_Form,Scroll,53,2025-06-01 11:24:56,In Progress
+U155,S8450,Application_Form,Visit,42,2025-06-01 13:09:00,In Progress
+U155,S8450,Internship_Detail,Exit,53,2025-06-01 13:10:05,In Progress
+U155,S8450,Internship_Listings,Submit,84,2025-06-01 13:10:34,In Progress
+U155,S8450,Home,Click,113,2025-06-01 13:10:58,In Progress
+U156,S7308,Confirmation_Page,Visit,86,2025-06-01 11:17:00,Completed
+U156,S7308,Internship_Listings,Visit,46,2025-06-01 11:18:17,Completed
+U156,S7308,Home,Visit,61,2025-06-01 11:19:12,Completed
+U157,S4532,Home,Submit,20,2025-06-01 13:43:00,Completed
+U157,S4532,Internship_Listings,Click,23,2025-06-01 13:43:40,Completed
+U157,S4532,Confirmation_Page,Submit,102,2025-06-01 13:44:15,Completed
+U157,S4532,Home,Exit,23,2025-06-01 13:45:33,Completed
+U158,S3595,Application_Form,Click,68,2025-06-01 12:26:00,In Progress
+U158,S3595,Confirmation_Page,Visit,29,2025-06-01 12:27:06,In Progress
+U158,S3595,Internship_Listings,Scroll,118,2025-06-01 12:27:24,In Progress
+U159,S5995,Confirmation_Page,Submit,76,2025-06-01 09:25:00,In Progress
+U159,S5995,Home,Submit,31,2025-06-01 09:25:26,In Progress
+U159,S5995,Application_Form,Click,32,2025-06-01 09:25:42,In Progress
+U159,S5995,Application_Form,Exit,28,2025-06-01 09:26:10,In Progress
+U159,S5995,Confirmation_Page,Visit,104,2025-06-01 09:27:37,In Progress
+U160,S7264,Internship_Listings,Submit,29,2025-06-01 13:33:00,In Progress
+U160,S7264,Internship_Listings,Visit,71,2025-06-01 13:33:18,In Progress
+U160,S7264,Home,Visit,55,2025-06-01 13:34:37,In Progress
+U160,S7264,Confirmation_Page,Visit,10,2025-06-01 13:36:00,In Progress
+U161,S9801,Application_Form,Click,80,2025-06-01 12:51:00,Completed
+U161,S9801,Application_Form,Exit,24,2025-06-01 12:51:55,Completed
+U161,S9801,Home,Exit,15,2025-06-01 12:53:12,Completed
+U161,S9801,Internship_Listings,Click,64,2025-06-01 12:54:42,Completed
+U161,S9801,Home,Scroll,23,2025-06-01 12:55:03,Completed
+U162,S7047,Confirmation_Page,Exit,19,2025-06-01 11:00:00,Completed
+U162,S7047,Internship_Detail,Click,89,2025-06-01 11:01:06,Completed
+U162,S7047,Internship_Detail,Submit,32,2025-06-01 11:02:11,Completed
+U162,S7047,Home,Submit,68,2025-06-01 11:03:23,Completed
+U162,S7047,Home,Click,29,2025-06-01 11:03:59,Completed
+U162,S7047,Internship_Listings,Exit,47,2025-06-01 11:04:11,Completed
+U163,S4673,Application_Form,Exit,109,2025-06-01 11:53:00,Completed
+U163,S4673,Home,Visit,104,2025-06-01 11:53:54,Completed
+U163,S4673,Internship_Detail,Submit,52,2025-06-01 11:54:36,Completed
+U164,S2514,Application_Form,Visit,31,2025-06-01 13:53:00,In Progress
+U164,S2514,Confirmation_Page,Submit,27,2025-06-01 13:53:35,In Progress
+U164,S2514,Internship_Listings,Click,113,2025-06-01 13:55:03,In Progress
+U164,S2514,Internship_Detail,Click,52,2025-06-01 13:55:19,In Progress
+U164,S2514,Internship_Listings,Visit,14,2025-06-01 13:56:01,In Progress
+U165,S8784,Internship_Listings,Click,78,2025-06-01 11:08:00,Completed
+U165,S8784,Application_Form,Visit,52,2025-06-01 11:09:19,Completed
+U165,S8784,Confirmation_Page,Scroll,97,2025-06-01 11:09:52,Completed
+U166,S7448,Application_Form,Click,113,2025-06-01 10:36:00,In Progress
+U166,S7448,Confirmation_Page,Submit,90,2025-06-01 10:37:23,In Progress
+U166,S7448,Home,Click,74,2025-06-01 10:37:54,In Progress
+U166,S7448,Internship_Detail,Click,63,2025-06-01 10:38:20,In Progress
+U166,S7448,Internship_Detail,Visit,77,2025-06-01 10:38:56,In Progress
+U167,S9877,Home,Submit,74,2025-06-01 09:37:00,Completed
+U167,S9877,Internship_Listings,Scroll,96,2025-06-01 09:37:50,Completed
+U167,S9877,Confirmation_Page,Click,80,2025-06-01 09:38:36,Completed
+U167,S9877,Application_Form,Submit,63,2025-06-01 09:38:49,Completed
+U167,S9877,Home,Submit,24,2025-06-01 09:39:56,Completed
+U167,S9877,Confirmation_Page,Scroll,21,2025-06-01 09:40:58,Completed
+U168,S9479,Internship_Listings,Exit,48,2025-06-01 10:00:00,Completed
+U168,S9479,Home,Scroll,86,2025-06-01 10:00:16,Completed
+U168,S9479,Confirmation_Page,Exit,34,2025-06-01 10:01:44,Completed
+U168,S9479,Internship_Listings,Exit,18,2025-06-01 10:02:59,Completed
+U168,S9479,Internship_Listings,Scroll,42,2025-06-01 10:03:48,Completed
+U168,S9479,Internship_Detail,Exit,49,2025-06-01 10:05:07,Completed
+U169,S1342,Confirmation_Page,Click,105,2025-06-01 12:05:00,In Progress
+U169,S1342,Home,Submit,31,2025-06-01 12:05:51,In Progress
+U169,S1342,Confirmation_Page,Submit,37,2025-06-01 12:07:13,In Progress
+U170,S3169,Application_Form,Visit,45,2025-06-01 13:15:00,In Progress
+U170,S3169,Internship_Detail,Submit,76,2025-06-01 13:15:57,In Progress
+U170,S3169,Internship_Detail,Scroll,72,2025-06-01 13:16:35,In Progress
+U171,S4909,Home,Exit,51,2025-06-01 10:52:00,Dropped
+U171,S4909,Application_Form,Visit,85,2025-06-01 10:53:09,Dropped
+U171,S4909,Home,Click,57,2025-06-01 10:53:40,Dropped
+U172,S2204,Internship_Detail,Submit,94,2025-06-01 09:31:00,In Progress
+U172,S2204,Home,Exit,39,2025-06-01 09:32:00,In Progress
+U172,S2204,Confirmation_Page,Exit,28,2025-06-01 09:32:10,In Progress
+U172,S2204,Internship_Listings,Exit,37,2025-06-01 09:33:16,In Progress
+U172,S2204,Home,Scroll,48,2025-06-01 09:34:04,In Progress
+U173,S2682,Internship_Detail,Scroll,101,2025-06-01 10:44:00,Dropped
+U173,S2682,Application_Form,Visit,98,2025-06-01 10:45:02,Dropped
+U173,S2682,Home,Click,64,2025-06-01 10:46:20,Dropped
+U173,S2682,Application_Form,Click,39,2025-06-01 10:47:13,Dropped
+U173,S2682,Internship_Listings,Submit,100,2025-06-01 10:47:57,Dropped
+U174,S5170,Confirmation_Page,Submit,67,2025-06-01 12:44:00,In Progress
+U174,S5170,Internship_Listings,Submit,84,2025-06-01 12:45:23,In Progress
+U174,S5170,Internship_Detail,Scroll,95,2025-06-01 12:46:18,In Progress
+U174,S5170,Confirmation_Page,Scroll,115,2025-06-01 12:47:00,In Progress
+U174,S5170,Home,Click,54,2025-06-01 12:48:21,In Progress
+U175,S8601,Internship_Listings,Exit,70,2025-06-01 10:59:00,Completed
+U175,S8601,Internship_Listings,Exit,55,2025-06-01 10:59:31,Completed
+U175,S8601,Internship_Detail,Scroll,35,2025-06-01 10:59:56,Completed
+U175,S8601,Application_Form,Click,42,2025-06-01 11:00:21,Completed
+U176,S2314,Application_Form,Click,77,2025-06-01 10:48:00,Completed
+U176,S2314,Application_Form,Click,81,2025-06-01 10:48:21,Completed
+U176,S2314,Internship_Detail,Scroll,107,2025-06-01 10:49:20,Completed
+U176,S2314,Home,Exit,69,2025-06-01 10:50:26,Completed
+U176,S2314,Home,Visit,73,2025-06-01 10:51:19,Completed
+U176,S2314,Home,Exit,33,2025-06-01 10:52:10,Completed
+U177,S2606,Internship_Listings,Click,112,2025-06-01 09:42:00,In Progress
+U177,S2606,Internship_Detail,Exit,20,2025-06-01 09:43:27,In Progress
+U177,S2606,Application_Form,Exit,66,2025-06-01 09:44:05,In Progress
+U177,S2606,Home,Submit,18,2025-06-01 09:45:00,In Progress
+U177,S2606,Application_Form,Exit,28,2025-06-01 09:45:39,In Progress
+U178,S7008,Internship_Detail,Click,32,2025-06-01 13:09:00,Completed
+U178,S7008,Home,Scroll,57,2025-06-01 13:09:18,Completed
+U178,S7008,Internship_Listings,Click,29,2025-06-01 13:10:04,Completed
+U179,S3695,Application_Form,Visit,9,2025-06-01 13:14:00,Dropped
+U179,S3695,Home,Submit,21,2025-06-01 13:15:27,Dropped
+U179,S3695,Internship_Detail,Submit,120,2025-06-01 13:16:41,Dropped
+U179,S3695,Internship_Detail,Submit,84,2025-06-01 13:17:16,Dropped
+U180,S4361,Confirmation_Page,Click,8,2025-06-01 11:15:00,Completed
+U180,S4361,Home,Exit,40,2025-06-01 11:16:17,Completed
+U180,S4361,Confirmation_Page,Visit,106,2025-06-01 11:17:31,Completed
+U180,S4361,Home,Exit,87,2025-06-01 11:18:52,Completed
+U180,S4361,Confirmation_Page,Submit,27,2025-06-01 11:19:06,Completed
+U180,S4361,Internship_Detail,Exit,79,2025-06-01 11:19:17,Completed
+U181,S3611,Confirmation_Page,Click,56,2025-06-01 11:50:00,In Progress
+U181,S3611,Internship_Listings,Exit,24,2025-06-01 11:50:43,In Progress
+U181,S3611,Application_Form,Visit,47,2025-06-01 11:51:21,In Progress
+U182,S1324,Home,Exit,44,2025-06-01 10:29:00,Dropped
+U182,S1324,Internship_Detail,Click,120,2025-06-01 10:29:25,Dropped
+U182,S1324,Internship_Detail,Submit,10,2025-06-01 10:30:14,Dropped
+U182,S1324,Confirmation_Page,Submit,69,2025-06-01 10:30:48,Dropped
+U182,S1324,Internship_Detail,Exit,72,2025-06-01 10:31:41,Dropped
+U183,S2521,Home,Click,114,2025-06-01 11:11:00,Completed
+U183,S2521,Internship_Listings,Exit,102,2025-06-01 11:11:23,Completed
+U183,S2521,Application_Form,Scroll,63,2025-06-01 11:12:01,Completed
+U183,S2521,Application_Form,Visit,63,2025-06-01 11:13:19,Completed
+U183,S2521,Confirmation_Page,Click,36,2025-06-01 11:13:34,Completed
+U184,S2927,Internship_Listings,Submit,59,2025-06-01 09:19:00,In Progress
+U184,S2927,Confirmation_Page,Visit,101,2025-06-01 09:20:04,In Progress
+U184,S2927,Application_Form,Exit,75,2025-06-01 09:21:13,In Progress
+U184,S2927,Internship_Detail,Submit,72,2025-06-01 09:22:02,In Progress
+U184,S2927,Internship_Detail,Scroll,46,2025-06-01 09:22:24,In Progress
+U185,S5058,Internship_Detail,Visit,35,2025-06-01 09:30:00,Completed
+U185,S5058,Internship_Listings,Submit,111,2025-06-01 09:31:15,Completed
+U185,S5058,Application_Form,Visit,58,2025-06-01 09:31:49,Completed
+U185,S5058,Application_Form,Submit,96,2025-06-01 09:32:20,Completed
+U185,S5058,Home,Click,12,2025-06-01 09:33:25,Completed
+U186,S9550,Internship_Listings,Submit,67,2025-06-01 12:01:00,Completed
+U186,S9550,Internship_Detail,Click,72,2025-06-01 12:01:54,Completed
+U186,S9550,Application_Form,Exit,105,2025-06-01 12:02:42,Completed
+U186,S9550,Confirmation_Page,Scroll,89,2025-06-01 12:03:11,Completed
+U186,S9550,Application_Form,Exit,71,2025-06-01 12:04:11,Completed
+U187,S6544,Internship_Detail,Scroll,104,2025-06-01 12:57:00,Completed
+U187,S6544,Confirmation_Page,Visit,33,2025-06-01 12:57:52,Completed
+U187,S6544,Internship_Detail,Click,102,2025-06-01 12:59:13,Completed
+U187,S6544,Internship_Detail,Scroll,22,2025-06-01 13:00:40,Completed
+U188,S4820,Confirmation_Page,Exit,113,2025-06-01 11:21:00,Completed
+U188,S4820,Internship_Listings,Scroll,24,2025-06-01 11:22:13,Completed
+U188,S4820,Confirmation_Page,Exit,106,2025-06-01 11:22:46,Completed
+U188,S4820,Confirmation_Page,Click,49,2025-06-01 11:24:02,Completed
+U189,S8209,Internship_Listings,Submit,7,2025-06-01 09:57:00,In Progress
+U189,S8209,Home,Submit,44,2025-06-01 09:57:25,In Progress
+U189,S8209,Confirmation_Page,Click,81,2025-06-01 09:58:28,In Progress
+U189,S8209,Confirmation_Page,Visit,30,2025-06-01 09:59:27,In Progress
+U189,S8209,Confirmation_Page,Visit,108,2025-06-01 09:59:44,In Progress
+U190,S5268,Home,Scroll,20,2025-06-01 12:14:00,Completed
+U190,S5268,Home,Visit,82,2025-06-01 12:15:08,Completed
+U190,S5268,Home,Click,49,2025-06-01 12:15:58,Completed
+U190,S5268,Internship_Listings,Scroll,95,2025-06-01 12:16:40,Completed
+U191,S6298,Home,Click,57,2025-06-01 12:04:00,In Progress
+U191,S6298,Internship_Listings,Submit,67,2025-06-01 12:04:57,In Progress
+U191,S6298,Internship_Detail,Click,66,2025-06-01 12:05:11,In Progress
+U191,S6298,Internship_Listings,Submit,103,2025-06-01 12:05:26,In Progress
+U192,S9967,Home,Scroll,91,2025-06-01 09:11:00,Completed
+U192,S9967,Confirmation_Page,Exit,20,2025-06-01 09:11:23,Completed
+U192,S9967,Home,Exit,91,2025-06-01 09:12:07,Completed
+U192,S9967,Application_Form,Visit,45,2025-06-01 09:13:01,Completed
+U192,S9967,Home,Scroll,73,2025-06-01 09:14:00,Completed
+U193,S5602,Confirmation_Page,Click,116,2025-06-01 11:46:00,Dropped
+U193,S5602,Application_Form,Click,18,2025-06-01 11:46:29,Dropped
+U193,S5602,Home,Exit,61,2025-06-01 11:47:11,Dropped
+U194,S8780,Internship_Detail,Exit,45,2025-06-01 13:51:00,In Progress
+U194,S8780,Internship_Listings,Exit,9,2025-06-01 13:51:57,In Progress
+U194,S8780,Application_Form,Visit,14,2025-06-01 13:52:13,In Progress
+U194,S8780,Internship_Detail,Submit,112,2025-06-01 13:52:54,In Progress
+U194,S8780,Internship_Detail,Exit,104,2025-06-01 13:54:09,In Progress
+U194,S8780,Application_Form,Submit,97,2025-06-01 13:55:00,In Progress
+U195,S6298,Confirmation_Page,Submit,38,2025-06-01 09:54:00,Completed
+U195,S6298,Internship_Detail,Submit,82,2025-06-01 09:54:29,Completed
+U195,S6298,Confirmation_Page,Visit,84,2025-06-01 09:55:39,Completed
+U195,S6298,Confirmation_Page,Scroll,79,2025-06-01 09:56:25,Completed
+U195,S6298,Application_Form,Exit,32,2025-06-01 09:57:51,Completed
+U195,S6298,Home,Visit,17,2025-06-01 09:58:13,Completed
+U196,S3173,Home,Scroll,92,2025-06-01 11:45:00,Completed
+U196,S3173,Internship_Detail,Scroll,62,2025-06-01 11:45:35,Completed
+U196,S3173,Home,Click,110,2025-06-01 11:46:01,Completed
+U196,S3173,Confirmation_Page,Exit,14,2025-06-01 11:47:15,Completed
+U196,S3173,Confirmation_Page,Visit,103,2025-06-01 11:48:40,Completed
+U196,S3173,Internship_Detail,Submit,110,2025-06-01 11:50:09,Completed
+U197,S8775,Confirmation_Page,Visit,113,2025-06-01 10:50:00,Completed
+U197,S8775,Internship_Listings,Scroll,97,2025-06-01 10:50:10,Completed
+U197,S8775,Internship_Listings,Scroll,102,2025-06-01 10:51:19,Completed
+U198,S3495,Application_Form,Exit,54,2025-06-01 12:15:00,Completed
+U198,S3495,Internship_Listings,Visit,25,2025-06-01 12:15:19,Completed
+U198,S3495,Confirmation_Page,Exit,19,2025-06-01 12:15:36,Completed
+U199,S3937,Internship_Detail,Click,106,2025-06-01 09:17:00,Completed
+U199,S3937,Home,Visit,93,2025-06-01 09:17:30,Completed
+U199,S3937,Confirmation_Page,Submit,67,2025-06-01 09:17:42,Completed
+U199,S3937,Confirmation_Page,Visit,107,2025-06-01 09:18:29,Completed
+U200,S8703,Internship_Detail,Visit,16,2025-06-01 13:54:00,Completed
+U200,S8703,Application_Form,Exit,109,2025-06-01 13:55:18,Completed
+U200,S8703,Internship_Detail,Exit,91,2025-06-01 13:55:35,Completed
+U200,S8703,Home,Exit,45,2025-06-01 13:56:22,Completed
+U200,S8703,Confirmation_Page,Submit,27,2025-06-01 13:57:43,Completed
