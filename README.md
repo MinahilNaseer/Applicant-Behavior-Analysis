@@ -1,6 +1,6 @@
 <!-- README content: Assignment 8 – Applicant Behavior Analysis -->
 <section>
-  <h1>📌 Assignment 8 – Applicant Behavior Analysis</h1>
+  <h1>Applicant Behavior Analysis</h1>
 
   <h2>🎯 Objective</h2>
   <p>
